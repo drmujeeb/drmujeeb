@@ -11,4 +11,4 @@ A compliance and risk professional moving from environmental regulation into cyb
 - 🎓 **Background:** M.Sc. Marine Environment & Resources / Oceanography (Erasmus+), B.Sc. Environmental Management; published environmental health researcher
 
   
-📫 [LinkedIn](https://www.linkedin.com/in/mujeeb-balogun/) · [Website](https://sites.google.com/view/mujeeb-balogun) ·  [Resume](Mujeeb_Balogun_Resume.pdf)
+📫 [LinkedIn](https://www.linkedin.com/in/mujeeb-balogun/) · [Website](https://sites.google.com/view/mujeeb-balogun)
